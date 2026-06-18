@@ -57,7 +57,7 @@ function addTransaction(event) {
 
     
 
-    text.value = "income";
+    text.value = "";
     amount.value = "";
     type.value = "";
 }
