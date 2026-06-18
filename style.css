@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+.container{
+    background: white;
+    width: 450px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+h2{
+    margin-top: 15px;
+}
+#balance{
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.summary{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.income-box, 
+.expense-box{
+    padding: 15px;
+    width: 45%;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.income-box{
+    background-color: #e8fff0;
+}
+.expense-box{
+    background-color: #ffeaea;
+}
+
+#income{
+    color: green;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#expense{
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+input, 
+select, 
+button{
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+button{
+    background: #4a90e2;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover{
+    opacity: 0.9;
+}
+
+#transaction-list{
+    list-style: none;
+    margin-top: 15px;
+}
+
+.transaction{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8f8f8;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.transaction.income{
+    border-right: 5px solid green;
+}
+
+.transaction.expense{
+    border-right: 5px solid red;
+}
+
+.delete-btn{
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+h3{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #ddd;
+    color: #333;
+}
